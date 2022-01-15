@@ -1,0 +1,8 @@
+**DEV EPOCHS**
+- [EPOCH1_MemGasAllocator](https://github.com/GONT-network/dev-docs-en/wiki/EPOCH1_MemGasAllocator/)
+- [EPOCH2_Monads_and_Actors](https://github.com/GONT-network/dev-docs-en/wiki/EPOCH2_Monads_and_Actors/)
+- [EPOCH3_multi-channels](https://github.com/GONT-network/dev-docs-en/wiki/EPOCH3_multi-channels/)
+- [EPOCH4_CBasicAltGas](https://github.com/GONT-network/dev-docs-en/wiki/EPOCH4_CBasicAltGas/)
+- [EPOCH5_BasicProgramGenerator](https://github.com/GONT-network/dev-docs-en/wiki/EPOCH5_BasicProgramGenerator/)
+- [EPOCH6_gVM_registers_based](https://github.com/GONT-network/dev-docs-en/wiki/EPOCH6_gVM_registers_based/)
+- [EPOCH7_gVM_stack_based](https://github.com/GONT-network/dev-docs-en/wiki/EPOCH7_gVM_stack_based/)
